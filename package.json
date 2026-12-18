@@ -1,0 +1,8 @@
+{
+  "name": "consulenza-casasmartlab",
+  "private": true,
+  "dependencies": {
+    "formidable": "^3.5.4",
+    "resend": "^4.0.0"
+  }
+}
